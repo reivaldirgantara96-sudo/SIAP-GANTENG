@@ -1,63 +1,78 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TRANSFORMASI SIAP GANTENG</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transformasi Siap Ganteng</title>
+
     <style>
         body {
             margin: 0;
             padding: 0;
-            background-color: #111;
-            color: #fff;
-            text-align: center;
             font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+
+            /* Background gambar */
+            background-image: url('/mnt/data/1000220444.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
         }
-        .container {
-            padding: 20px;
+
+        /* Overlay gelap tipis agar teks terbaca */
+        .overlay {
+            background: rgba(0, 0, 0, 0.55);
+            width: 100%;
+            height: 100vh;
+            padding: 40px 20px;
+            box-sizing: border-box;
         }
-        img {
-            width: 85%;
-            max-width: 350px;
-            border-radius: 15px;
+
+        h1 {
+            font-size: 32px;
+            font-weight: bold;
             margin-top: 20px;
         }
-        h1 {
-            font-size: 28px;
-            margin-top: 15px;
-        }
+
         p {
-            font-size: 18px;
-            opacity: 0.8;
+            font-size: 20px;
+            margin-top: 10px;
+            margin-bottom: 40px;
         }
-        a {
+
+        .btn {
             display: block;
-            background: #ff4f00;
-            color: white;
-            text-decoration: none;
-            padding: 15px;
-            margin: 15px auto;
             width: 80%;
             max-width: 350px;
+            padding: 15px;
+            margin: 15px auto;
             border-radius: 10px;
             font-size: 20px;
             font-weight: bold;
+            text-decoration: none;
+            color: white;
         }
-        a.tiktok {
-            background: #000;
-            border: 2px solid #fff;
+
+        .btn-shopee {
+            background-color: #ff5a00;
+        }
+
+        .btn-tt {
+            border: 2px solid white;
+            background-color: rgba(0,0,0,0.3);
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <img src="https://raw.githubusercontent.com/USERNAME/REPO/main/foto.jpg" alt="Foto profil">
 
-        <h1>TRANSFORMASI SIAP GANTENG</h1>
-        <p>Menjual Pomade, Minyak Rambut, dan Lain-lain.</p>
+<div class="overlay">
+    <h1>TRANSFORMASI SIAP GANTENG</h1>
+    <p>Menjual Pomade, Minyak Rambut, dan Lain-lain.</p>
 
-        <a href="https://id.shp.ee/ihsguc6?smtt=0.0.9" target="_blank">🛒 Buka Toko Shopee</a>
-        <a href="https://tiktok.com/@siap.ganteng8" class="tiktok" target="_blank">🎵 TikTok Saya</a>
-    </div>
+    <a href="https://shopee.co.id" class="btn btn-shopee">🛒 Buka Toko Shopee</a>
+    <a href="https://tiktok.com" class="btn btn-tt">🎵 TikTok Saya</a>
+</div>
+
 </body>
 </html>
